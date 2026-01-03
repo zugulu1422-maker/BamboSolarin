@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite as below."
+title: "Hybrid Machine Learning–Deep Learning Architectures: A Systematic Review of Integration Strategies, Performance Trade-offs, and Application Domains"
+type: dataset
+authors:
+  - family-names: "Solarin"
+    given-names: "Shamsideen Adebambo"
+    orcid: "https://orcid.org/0009-0000-4979-7012"
+    email: "zugulu1422@gmail.com"
+    affiliation: "Department of Computer Science, Lead City University, Ibadan, Nigeria"
+  - family-names: "Ayeni"
+    given-names: "Oluwapelumi Oreloluwa"
+    affiliation: "Department of Computer Science, Lead City University, Ibadan, Nigeria"
+  - family-names: "Sakpere"
+    given-names: "Wilson"
+    orcid: "https://orcid.org/0000-0003-2429-8924"
+    affiliation: "Department of Computer Science, Lead City University, Ibadan, Nigeria"
+identifiers:
+  - type: doi
+    value: "10.17605/OSF.IO/M374Y"
+    description: "OSF Registration DOI"
+  # Uncomment and update after Zenodo release:
+  # - type: doi
+  #   value: "10.5281/zenodo.XXXXXXX"
+  #   description: "Zenodo Archive DOI"
+repository-code: "https://github.com/zugulu1422-maker/BamboSolarin"
+url: "https://doi.org/10.17605/OSF.IO/M374Y"
+keywords:
+  - "hybrid architectures"
+  - "machine learning"
+  - "deep learning"
+  - "systematic review"
+  - "PROBAST"
+  - "integration strategies"
+license: "CC-BY-4.0"
+date-released: "2025-12-31"
+version: "1.0.0"
+abstract: >-
+  Supplementary materials for a systematic review of hybrid machine learning-deep learning 
+  architectures. This repository contains search strategies, data extraction forms, 
+  PRISMA documentation, quality assessment frameworks, architecture classification codebooks, 
+  and evidence tables synthesising 457 studies across eight application domains.
